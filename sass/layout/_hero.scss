@@ -1,0 +1,55 @@
+@use '../abstracts/' as *;
+
+.hero {
+    &__container {
+        max-width: 1600px;
+        width: 90%;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr; 
+    }
+    &__content{
+        padding-top: 100px;
+    }
+    &__title {
+        font-size: 44px;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 24px;
+    }
+    &__subtitle {
+        color: $text-gray;
+        line-height: 1.6;
+        margin-bottom: 36px;
+        max-width: 580px;
+        font-weight: 300;
+    }
+    &__cta {
+        display: flex;
+        align-items: center;
+        gap: 36px;
+        margin-bottom: 56px;
+    }
+    &__visual {
+        position: relative;
+
+    }
+    &__flower{
+        position: absolute;
+        top: -40px;
+        right: -40px;
+        z-index: 0;
+        pointer-events: none;
+    }
+    &__model {
+        position: absolute;
+        bottom: 0;
+        left: -70%;
+        z-index: 1;
+        width: 185%;
+        max-width: none;
+        height: auto;
+
+    }
+}
+

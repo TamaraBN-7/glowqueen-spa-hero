@@ -1,0 +1,13 @@
+// ==========================================
+// ARCHIVO MAESTRO SCSS (ARQUITECTURA 7-1 MODERNA)
+// Utiliza el sistema de módulos oficial: @use
+// ==========================================
+
+@use 'abstracts';
+@use 'vendors';
+@use 'base';
+@use 'layout';
+@use 'components';
+@use 'pages';
+@use 'themes';
+@use 'settings';

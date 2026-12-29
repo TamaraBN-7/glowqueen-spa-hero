@@ -1,0 +1,76 @@
+@use '../abstracts' as *;
+
+.stats {
+    background-color: $white;
+    border-radius: 16px;
+    padding: 32px 40px;
+    display: flex;
+    width: 500px;
+    justify-content: space-between;
+    gap: 32px;
+    position: relative;
+    z-index: 2;
+    &__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    &__img {
+        width: 54px;
+        height: 54px;
+        margin-bottom: 16px;
+        background-color: $cyan;
+        border-radius: 50%;
+        padding: 14px;
+    }
+    &__number {
+        font-size: 26px;
+        font-weight: 400;
+        margin-bottom: 8px;
+        color: $dark-blue;
+        &--bold {
+            font-weight: 600;
+        }
+    }
+    &__label {
+        font-size: 12px;
+        line-height: 1.4;
+        color: $text-gray;
+        font-weight: 300;
+    }
+}
+
+.testimonial {
+    background-color: rgba($white, 0.55);
+    backdrop-filter: blur(8px);
+    border-radius: 16px; 
+    padding: 20px 24px; 
+    width: 290px; 
+    position: absolute; 
+    z-index: 2;
+    &__quote {
+        width: 22px; 
+        margin-bottom: 8px;
+    }
+    &__text {
+        font-size: 13px; 
+        line-height: 1.5; 
+        color: $text-dark; 
+        margin-bottom: 12px;
+    }
+    &__author {
+        font-size: 14px; 
+        font-weight: 600; 
+        color: $dark-blue; 
+        font-style: normal;
+    }
+    &--top {
+        top: 200px; 
+        right: -65px;
+    }
+    &--bottom{
+        bottom: 10px; 
+        right: 10px;
+    }
+}

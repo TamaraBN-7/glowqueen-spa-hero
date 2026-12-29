@@ -1,0 +1,43 @@
+@use '../abstracts' as *;
+@use 'sass:color';
+
+.btn-primary{
+    background-color: $dark-blue;
+    color: $white;
+    padding: 14px 36px;
+    border-radius: 32px;
+    display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    &:hover{
+        background-color: color.adjust($dark-blue, $lightness: 10%);
+    }
+}
+.icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    &:hover {
+        opacity: 0.7;
+    }
+}
+.btn-video {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    color: $dark-blue;
+    font-weight: 400;
+    &__icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background-color: $white;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s ease;
+    }
+    &:hover &__icon {
+        transform: scale(1.08);
+    }
+}

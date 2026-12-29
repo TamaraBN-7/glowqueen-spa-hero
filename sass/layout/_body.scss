@@ -1,0 +1,26 @@
+@use '../abstracts/' as *;
+
+body {
+    position: relative;
+    overflow-x: hidden;
+}
+body::before{
+    background-color: $gray;
+    width: 100%;
+    height: 600px;
+    top: 0;
+    left: 0;
+    position: absolute;
+    z-index: -2;
+    content: "";
+}
+body::after {
+    background-color: $cyan;
+    width: 34%;
+    height: 600px;
+    top: 0;
+    right: 0;
+    position: absolute;
+    z-index: -1;
+    content: "";
+}
