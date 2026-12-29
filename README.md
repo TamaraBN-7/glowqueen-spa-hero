@@ -4,7 +4,7 @@ Proyecto práctico de maquetación web desarrollado para el **Máster en Desarro
 
 ## Demo en vivo
 
-- **GitHub Pages:** *(Pendiente de publicar en la siguiente fase)*
+- **GitHub Pages:** [https://tamarabn-7.github.io/glowqueen-spa-hero/](https://tamarabn-7.github.io/glowqueen-spa-hero/)
 
 ## Tecnologías utilizadas
 
